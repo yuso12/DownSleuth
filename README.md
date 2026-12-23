@@ -6,6 +6,8 @@ Windows · MIT License
 
 ## English
 
+![English](Screen(en).png)
+
 See what takes up space in your Downloads folder and which files were downloaded twice.
 
 - Finds identical copies
@@ -21,6 +23,8 @@ Or run it with Python 3: double-click `baslat.pyw`.
 Folders created on disk have Turkish names.
 
 ## Türkçe
+
+![Türkçe](Screen(tr).png)
 
 İndirilenler klasöründe yeri neyin kapladığını ve hangi dosyaların iki kez indiğini gösterir.
 
@@ -38,6 +42,8 @@ Diskte oluşturulan klasörlerin adları Türkçedir.
 
 ## Deutsch
 
+![Deutsch](Screen(de).png)
+
 Zeigt, was in deinem Download-Ordner Platz belegt und welche Dateien doppelt heruntergeladen wurden.
 
 - Findet identische Kopien
@@ -53,6 +59,8 @@ Oder mit Python 3: Doppelklick auf `baslat.pyw`.
 Die angelegten Ordner haben türkische Namen.
 
 ## Русский
+
+![Русский](Screen(ru).png)
 
 Показывает, что занимает место в папке «Загрузки» и какие файлы скачаны дважды.
 
@@ -70,6 +78,8 @@ Die angelegten Ordner haben türkische Namen.
 
 ## Français
 
+![Français](Screen(fr).png)
+
 Montre ce qui prend de la place dans le dossier Téléchargements et les fichiers téléchargés deux fois.
 
 - Trouve les copies identiques
@@ -85,6 +95,8 @@ Ou avec Python 3 : double-cliquez sur `baslat.pyw`.
 Les dossiers créés portent des noms turcs.
 
 ## Italiano
+
+![Italiano](Screen(it).png)
 
 Mostra cosa occupa spazio nella cartella Download e quali file sono stati scaricati due volte.
 
