@@ -1,0 +1,3 @@
+import dedektif
+
+dedektif.calistir()
